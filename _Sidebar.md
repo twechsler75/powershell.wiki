@@ -1,1 +1,7 @@
-* [HOME](Home)
+* [Home](Home)
+* [Installation](Installation)
+* [Usage](Usage)
+  * [Tutorial mode](Tutorial-mode)
+  * [Init mode](Init-mode)
+  * [Command line modifiers](Command-line-modifiers)
+* [Roadmap](Roadmap)
